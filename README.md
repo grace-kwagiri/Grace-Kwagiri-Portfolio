@@ -80,7 +80,7 @@ I'm particularly interested in data analytics, business intelligence, applied AI
 - Managed spreadsheets, data organization, documentation, and information tracking.
 - Assisted with operational coordination and routine data related tasks.
 
-**Data Analyst (Projects & Professional Development)** | 2024–Present  
+**Data Analyst (Projects & Professional Development)** | 2025–Present  
 - Built interactive dashboards and conducted exploratory data analysis (EDA).
 - Developed SQL databases, data cleaning workflows, and analytical reporting solutions.
 - Applied Excel, Power BI, SQL, and Python to practical data projects.
