@@ -98,7 +98,7 @@ I'm particularly interested in data analytics, business intelligence, applied AI
 
 - 📧 Email: gracekwagiri@gmail.com  
 - 💼 LinkedIn: www.linkedin.com/in/grace-kwagiri-969985221
-- 🌐 Portfolio: [Add if available]
+- 🌐 Portfolio: 
 
 ---
 
@@ -106,5 +106,5 @@ I'm particularly interested in data analytics, business intelligence, applied AI
 
 - Completing IBM Data Science Certification  
 - Building real-world data projects  
-- Open to Junior Data Analyst opportunities  
+- Open to opportunities  
 
