@@ -4,7 +4,7 @@
 
 ---
 
-## 🧠 ## 🧠 About Me
+## 🧠 About Me
 
 I'm a data driven professional with practical experience in data management, reporting, data validation, exploratory data analysis (EDA), and dashboard development.
 
