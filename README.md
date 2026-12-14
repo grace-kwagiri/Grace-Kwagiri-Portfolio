@@ -1,16 +1,20 @@
 <h1 align="center">Hi, I'm Grace Joel Kwagiri 👋</h1>
 
-<h3 align="center">Junior Data Analyst | Python • SQL • PowerBI • Business Intelligence</h3>
+<h3 align="center">Data Analyst | Excel • SQL • Power BI • Python | Business Intelligence</h3>
 
 ---
 
-## 🧠 About Me
+## 🧠 ## 🧠 About Me
 
-Analytical and detail-driven Data Analyst with hands-on experience in data cleaning, exploratory data analysis (EDA), and dashboard development.
+I'm a data driven professional with practical experience in data management, reporting, data validation, exploratory data analysis (EDA), and dashboard development.
 
-I specialize in transforming complex datasets into actionable insights using Python, SQL, Excel, and Power BI. Currently completing the IBM Data Science Professional Certificate with project experience in health analytics, consumer behavior, and financial risk assessment.
+I work with **Excel, SQL, Power BI, and Python** to transform raw data into meaningful insights, identify patterns, improve reporting processes, and support informed decision making.
 
-I’m passionate about using data to support decision-making, uncover trends, and solve real-world problems.
+My experience spans operational data management and analytical projects, including construction materials testing data, healthcare analytics, consumer behavior analysis, and business intelligence dashboards.
+
+I'm currently advancing my technical expertise through the **IBM Data Science Professional Certificate**, alongside professional training in Python, data science, and artificial intelligence.
+
+I'm particularly interested in data analytics, business intelligence, applied AI, and research-driven problem-solving. I enjoy working with real world datasets and developing practical, data informed solutions to business and operational challenges.
 
 ---
 
@@ -50,28 +54,49 @@ I’m passionate about using data to support decision-making, uncover trends, an
 
 ---
 
-## 📜 Certifications
+## 📜 Certifications & Professional Training
 
-- IBM Data Science Professional Certificate *(In Progress)*
+- **IBM Data Science Professional Certificate** — In Progress
+- **Data Analysis with Python** — April 2026
+- **Python for Data Science & AI: Hands-On** — February 2026
+- **Data Science Methodology** — December 2025
+- **Tools for Data Science** — November 2025
+- **What Is Data Science?** — October 2025
+- **HP LIFE – Data Analytics** — August 2025
+- **Women Techsters Fellowship (WTF'26)** — October 2026
+
 
 ---
 
 ## 🌍 Experience Snapshot
 
-- Data Analyst (Projects & Training) — 2024–Present  
-- Built dashboards, performed EDA, and developed ETL-style workflows  
+**Data & Reporting Assistant — CCECC** | June 2026  
+- Managed and validated construction materials testing data, including FDT, DCP, and CBR records.
+- Developed Excel based reporting templates, automated calculations, and data summaries.
+- Prepared analytical reports, charts, and documentation to support project reporting and data accuracy.
 
-- Team Lead (Internship) — Galaxy TV  
-- Managed workflows, improved efficiency, coordinated cross-functional teams  
+**AI Operations Assistant — ESOM** | January–May 2026  
+- Supported administrative and operational workflows using Google Workspace.
+- Managed spreadsheets, data organization, documentation, and information tracking.
+- Assisted with operational coordination and routine data related tasks.
 
-- Minister of Science & Technology — ANSU  
-- Organized tech programs, workshops, and innovation initiatives  
+**Data Analyst (Projects & Professional Development)** | 2024–Present  
+- Built interactive dashboards and conducted exploratory data analysis (EDA).
+- Developed SQL databases, data cleaning workflows, and analytical reporting solutions.
+- Applied Excel, Power BI, SQL, and Python to practical data projects.
 
+**Team Lead (Internship) — Galaxy TV**
+- Coordinated team activities, managed workflows, and supported production operations.
+- Facilitated collaboration and task execution across team members.
+
+**Minister of Science & Technology — ANSU**
+- Organized technology-focused programs, workshops, and innovation initiatives.
+- Coordinated student engagement and supported technology-driven activities.
 ---
 
 ## 🤝 Let's Connect
 
-- 📧 Email: kwagiriculture@gmail.com  
+- 📧 Email: gracekwagiri@gmail.com  
 - 💼 LinkedIn: www.linkedin.com/in/grace-kwagiri-969985221
 - 🌐 Portfolio: [Add if available]
 
