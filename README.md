@@ -57,11 +57,11 @@ I'm particularly interested in data analytics, business intelligence, applied AI
 ## 📜 Certifications & Professional Training
 
 - **IBM Data Science Professional Certificate** — In Progress
-- **Data Analysis with Python** — April 2026
-- **Python for Data Science & AI: Hands-On** — February 2026
-- **Data Science Methodology** — December 2025
-- **Tools for Data Science** — November 2025
-- **What Is Data Science?** — October 2025
+- **Data Analysis with Python** — April 2026 https://coursera.org/verify/STO98NMD6D5T 
+- **Python for Data Science & AI: Hands-On** — February 2026 https://coursera.org/verify/JJ3KJ6Q9KSDT
+- **Data Science Methodology** — December 2025 https://coursera.org/verify/1U2ADNOOMSTL
+- **Tools for Data Science** — November 2025 https://coursera.org/verify/AKBYZ14JQ4RZ
+- **What Is Data Science?** — October 2025 https://coursera.org/verify/S0FB11ZDN7WK 
 - **HP LIFE – Data Analytics** — August 2025
 - **Women Techsters Fellowship (WTF'26)** — October 2026
 
